@@ -38,7 +38,7 @@
 ### Internship
 
 1. アイシン・ソフトウェア株式会社（July, 2022 - September 2022, [WISE Program for AI Electronics, Tohoku University](https://www.aie.tohoku.ac.jp)）
-2. [東京大学物性研究所](https://www.pasums.issp.u-tokyo.ac.jp/teams/)（April 2023 - ）
+2. [東京大学物性研究所](https://www.pasums.issp.u-tokyo.ac.jp/teams/)（April 2023 - April 2024）
 
 <!--
 **KatsuhiroArimoto/KatsuhiroArimoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
